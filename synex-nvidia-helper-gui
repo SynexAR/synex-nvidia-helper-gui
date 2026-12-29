@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -e
+
+exec /usr/bin/python3 /usr/share/synex-nvidia-helper-gui/synex_nvidia_helper_gui.py "$@"

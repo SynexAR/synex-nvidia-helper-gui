@@ -1,0 +1,14 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=NVIDIA Driver Assistant
+Name[es]=Asistente de Drivers NVIDIA
+Comment=Install NVIDIA drivers on Synex
+Comment[es]=Instalar drivers NVIDIA en Synex
+Icon=synex-nvidia-helper-gui
+Exec=synex-nvidia-helper-gui
+Terminal=false
+Categories=System;Settings;
+Keywords=nvidia;driver;gpu;graphics;
+StartupNotify=true
+StartupWMClass=ar.synex.nvidia-helper-gui

@@ -1,0 +1,4 @@
+ar.synex.nvidia-helper-gui.desktop usr/share/applications
+svg/synex-nvidia-helper-gui.svg usr/share/icons/hicolor/scalable/apps
+synex_nvidia_helper_gui.py usr/share/synex-nvidia-helper-gui
+synex-nvidia-helper-gui usr/bin

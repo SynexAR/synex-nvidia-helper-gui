@@ -1,0 +1,13 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+override_dh_auto_install:
+	# Instalación manual manejada por debian/install
+	
+override_dh_auto_build:
+	# No requiere compilación
+	
+override_dh_auto_test:
+	# Sin tests por ahora

@@ -1,0 +1,114 @@
+synex-nvidia-helper-gui (1.0.11-1) stable; urgency=medium
+
+  * Updated legacy production driver download URLs for branch 580 and 595.
+  * Replaced legacy new features driver from 615 to 620.
+
+ -- Synex Team <root@synex.ar>  Wed, 09 Dec 2026 21:30:00 -0300
+
+synex-nvidia-helper-gui (1.0.10-1) stable; urgency=medium
+
+  * Updated legacy production driver download URLs for branch 595.
+  * Replaced legacy new features driver from 610 to 615.
+
+ -- Synex Team <root@synex.ar>  Tue, 29 Sep 2026 23:10:00 -0300
+
+synex-nvidia-helper-gui (1.0.9-1) stable; urgency=medium
+
+  * Updated legacy production driver download URLs for branches 610, 595 and 580.
+
+ -- Synex Team <root@synex.ar>  Sun, 23 Ago 2026 19:00:00 -0300
+
+synex-nvidia-helper-gui (1.0.8-1) stable; urgency=medium
+
+  * Added linux-headers-amd64 and dkms as dependencies for legacy driver support.
+  * Updated legacy production driver download URLs for branches 595 and 580.
+  * Added legacy branch 610 (new features branch).
+
+ -- Synex Team <root@synex.ar>  Fri, 03 Jul 2026 02:00:00 -0300
+
+synex-nvidia-helper-gui (1.0.7-2) unstable; urgency=medium
+
+  * Updated legacy production driver download URLs for branch 580
+
+ -- Synex Team <root@synex.ar>  Thu, 14 May 2026 19:30:00 -0300
+
+synex-nvidia-helper-gui (1.0.7-1) unstable; urgency=medium
+
+  * Updated legacy production driver download URLs for branches 595 and 580
+
+ -- Synex Team <root@synex.ar>  Thu, 14 May 2026 19:30:00 -0300
+
+synex-nvidia-helper-gui (1.0.6-1) unstable; urgency=medium
+
+  * Added legacy in-branch driver update detection for active production
+    branches.
+  * Compare installed NVIDIA driver version against the bundled target version
+    for the selected legacy branch.
+  * Skip reinstall when the selected legacy branch is already up to date.
+  * Offer update when an older version is detected within the same legacy
+    branch.
+  * Prevent automatic legacy updates across different driver branches.
+  * Added support for in-place legacy driver updates while the NVIDIA driver is
+    already running, using --allow-installation-with-running-driver.
+  * Added user-facing dialogs for up-to-date, update-available, cross-branch,
+    and driver detection states.
+
+ -- Synex Team <root@synex.ar>  Fri, 01 May 2026 00:30:00 -0300
+
+synex-nvidia-helper-gui (1.0.5-1) unstable; urgency=medium
+
+  * Fixed kernel headers handling in repository and legacy installation modes.
+  * Removed unconditional installation of linux-headers-$(uname -r), which could
+    mark versioned kernel header packages as manually installed.
+  * Added a safe runtime check for /lib/modules/$(uname -r)/build before trying
+    to install versioned kernel headers as a fallback.
+  * Ensured linux-image-amd64 and linux-headers-amd64 remain marked as manual
+    packages, while fallback-installed versioned headers are marked automatic.
+  * Added --no-upgrade when installing build prerequisites to avoid upgrading
+    linux-headers-amd64 during NVIDIA driver installation.
+  * Prevented partial kernel/header upgrades while installing NVIDIA drivers,
+    ensuring modules are built against the currently running kernel.
+  * Moved NVIDIA helper runtime log and state files from /tmp to
+    /var/log/synex-nvidia-helper-gui.* for easier troubleshooting and
+    persistent diagnostics.
+
+ -- Synex Team <root@synex.ar>  Fri, 24 Apr 2026 18:30:00 -0300
+
+synex-nvidia-helper-gui (1.0.4-1) unstable; urgency=medium
+
+  * Legacy mode: ensure NVIDIA modules are added to initramfs-tools
+    configuration (nvidia, nvidia_modeset, nvidia_uvm, nvidia_drm).
+  * Legacy mode: always write nvidia-drm modeset=1 configuration.
+  * Legacy mode: explicitly rebuild initramfs and update GRUB after
+    installation.
+  * Legacy mode: add branch 595 as latest production driver option.
+
+ -- Bruno Ernesto Russo <root@synex.ar>  Sun, 19 Apr 2026 22:00:00 -0300
+
+synex-nvidia-helper-gui (1.0.3-1) unstable; urgency=medium
+
+  * Updated production driver
+  * Force dark mode in UI
+
+ -- Bruno Ernesto Russo <root@synex.ar>  Sun, 11 Jan 2025 17:30:00 -0300
+
+synex-nvidia-helper-gui (1.0.2-1) unstable; urgency=medium
+
+  * Ensure DKMS headers are installed in both flows:
+    - Repo mode: install linux-headers-amd64 and try linux-headers for the running kernel.
+    - Legacy (.run) mode: install linux-headers-amd64 and try linux-headers for the running kernel.
+  * Fix log auto-scroll by using the correct ScrolledWindow reference.
+
+ -- Bruno Ernesto Russo <root@synex.ar>  Sun, 11 Jan 2025 17:30:00 -0300
+
+synex-nvidia-helper-gui (1.0.1-1) unstable; urgency=medium
+
+  * Legacy mode: detect GNOME + GDM3 and enable NVIDIA Wayland support (nvidia-drm modeset=1, disable 61-gdm.rules).
+
+ -- Bruno Ernesto Russo <root@synex.ar>  Sun, 28 Dec 2025 22:00:00 -0300
+
+synex-nvidia-helper-gui (1.0.0-1) unstable; urgency=medium
+
+  * Initial version of Synex helper GUI for NVIDIA driver installation
+
+ -- Bruno Ernesto Russo <root@synex.ar>  Sat, 27 Dec 2025 19:00:00 -0300

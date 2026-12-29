@@ -1,0 +1,24 @@
+Source: synex-nvidia-helper-gui
+Section: utils
+Priority: optional
+Maintainer: Synex Team <root@synex.ar>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+Homepage: https://synex.ar
+
+Package: synex-nvidia-helper-gui
+Architecture: all
+Depends: ${misc:Depends}, python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, pciutils, bash, curl, wget, linux-headers-amd64, dkms
+Description: Synex NVIDIA driver helper
+ Synex NVIDIA Helper is a graphical tool to install and configure
+ NVIDIA drivers on Synex/Debian 13 systems.
+ .
+ The helper:
+  * Configures NVIDIA's official CUDA repository for Debian 13 (via cuda-keyring).
+  * Provides built-in support for installing NVIDIA legacy drivers (580, 470, 390, 340 series)
+    using NVIDIA’s official .run installers.
+  * Uses nvidia-driver-assistant to detect the GPU and suggest the proper driver.
+  * Guides the user through installing the proprietary NVIDIA driver.
+  * Logs technical details of the run to /tmp/nvidia-install.log.
+  * Suggests and optionally triggers a reboot to activate the driver.
